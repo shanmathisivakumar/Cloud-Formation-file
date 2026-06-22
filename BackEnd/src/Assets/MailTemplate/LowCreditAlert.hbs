@@ -1,0 +1,21 @@
+<html>
+  <body style="font-family: Arial, sans-serif; background-color: #f8f9fa; padding: 20px;">
+    <div style="max-width: 600px; margin: 0 auto; background-color: #fff; padding: 20px; border-radius: 8px;">
+      <h2 style="color: #dc3545;">⚠️ Low Credit Alert</h2>
+      <p>Dear {{customer_name}},</p>
+      <p>Your Sharyx call credits are running low.</p>
+      <table style="width: 100%; margin: 20px 0; border-collapse: collapse;">
+        <tr>
+          <td style="padding: 8px; border: 1px solid #ddd;"><strong>Remaining Credits:</strong></td>
+          <td style="padding: 8px; border: 1px solid #ddd;">{{remaining_credits}}</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px; border: 1px solid #ddd;"><strong>Threshold:</strong></td>
+          <td style="padding: 8px; border: 1px solid #ddd;">{{threshold}}</td>
+        </tr>
+      </table>
+      <p>Please recharge your credits soon to ensure uninterrupted call services.</p>
+      <p>Best regards,<br><strong>The Sharyx Team</strong></p>
+    </div>
+  </body>
+</html>

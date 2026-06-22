@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <body style="font-family: Arial, sans-serif; background: #f7f7f7; padding: 20px;">
+    <div style="max-width: 600px; margin: auto; background: #fff; border-radius: 8px; padding: 20px;">
+      <div style="text-align: center;">
+        <img src="{{logo}}" alt="Logo" width="120" style="margin-bottom: 10px;" />
+        <h2 style="color: #d9534f;">No File Found Alert</h2>
+      </div>
+
+      <p>Hello Admin,</p>
+      <p>
+        The customer needs access to the data corresponding to their chosen date
+      </p>
+
+      <table style="width: 100%; border-collapse: collapse;">
+        <tr>
+          <td style="padding: 8px; border: 1px solid #ddd;"><strong>Customer Name</strong></td>
+          <td style="padding: 8px; border: 1px solid #ddd;">{{customer_name}}</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px; border: 1px solid #ddd;"><strong>Workspace Name</strong></td>
+          <td style="padding: 8px; border: 1px solid #ddd;">{{Workspace_Name}}</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px; border: 1px solid #ddd;"><strong>Date</strong></td>
+          <td style="padding: 8px; border: 1px solid #ddd;">{{missing_date}}</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

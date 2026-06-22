@@ -1,0 +1,55 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⚠️ Low Credit Alert - Admin</title>
+  </head>
+  <body
+    style="font-family: Arial, sans-serif; background-color: #f8f9fa; padding: 20px; margin: 0;"
+  >
+    <div
+      style="max-width: 600px; margin: 0 auto; background-color: #ffffff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);"
+    >
+      <h2 style="color: #dc3545; margin-top: 0;">⚠️ Low Credit Alert</h2>
+
+      <p>Hello Admin,</p>
+      <p>
+        The customer <strong>{{customer_name}}</strong> has reached a low credit
+        threshold.
+      </p>
+
+      <table
+        style="width: 100%; margin: 20px 0; border-collapse: collapse; border: 1px solid #ddd;"
+      >
+        <tr>
+          <td
+            style="padding: 10px; border: 1px solid #ddd; background-color: #f8f9fa;"
+          >
+            <strong>Remaining Credits:</strong>
+          </td>
+          <td style="padding: 10px; border: 1px solid #ddd;">
+            {{remaining_credits}}
+          </td>
+        </tr>
+        <tr>
+          <td
+            style="padding: 10px; border: 1px solid #ddd; background-color: #f8f9fa;"
+          >
+            <strong>Threshold:</strong>
+          </td>
+          <td style="padding: 10px; border: 1px solid #ddd;">{{threshold}}</td>
+        </tr>
+      </table>
+
+      <p>
+        Please consider reaching out to this customer or automatically
+        replenishing their credits if necessary.
+      </p>
+
+      <p>
+        Best regards,<br />
+        <strong>The Sharyx Credit System</strong>
+      </p>
+    </div>
+  </body>
+</html>
